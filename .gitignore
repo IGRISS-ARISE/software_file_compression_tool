@@ -1,0 +1,52 @@
+# Compiled binaries & build artifacts
+build/
+bin/
+out/
+*.exe
+*.out
+*.app
+*.o
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.a
+*.so
+*.dylib
+compressor
+compressor.exe
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+Makefile.cmake
+
+# Compressed, temporary & benchmark artifacts
+*.huf
+*.rle
+*.cmp
+*.bin
+*.tmp
+bench_*
+test_*
+testfile*
+decompressed_*
+*_decompressed.*
+
+# IDE & Editor files
+.vscode/
+.vs/
+.idea/
+*.sln
+*.vcxproj*
+*.user
+*.suo
+
+# OS generated files
+.DS_Store
+Thumbs.db
+desktop.ini
